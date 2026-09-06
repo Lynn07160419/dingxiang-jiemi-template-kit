@@ -1,0 +1,21 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# 私有活动配置、报名数据与运行时数据不得进入仓库。
+config/event.local.json
+config/event.production*.json
+题目正确答案与容错答案.md
+data/
+outputs/
+测试二维码/
+交付包/
+# 常见的报名表与现场文档应放在私有工作目录；按实际文件名补充忽略规则。
+*正式分组名单*.xlsx
+*活动策划案*.docx
+*玩家手册*.docx
+*.log
+*.pid

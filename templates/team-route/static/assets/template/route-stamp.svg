@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" role="img" aria-labelledby="title desc">
+  <title id="title">定向越野路线印章</title>
+  <desc id="desc">由虚线路径连接三个圆形点位的横向图形</desc>
+  <path d="M64 150c58-122 126 42 205-50 60-70 112 52 184-36" fill="none" stroke="#0E6F64" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 28"/>
+  <g fill="#fff" stroke="#C79A52" stroke-width="12">
+    <circle cx="64" cy="150" r="24"/>
+    <circle cx="269" cy="100" r="24"/>
+    <circle cx="453" cy="64" r="24"/>
+  </g>
+  <g fill="#0E6F64">
+    <circle cx="64" cy="150" r="8"/>
+    <circle cx="269" cy="100" r="8"/>
+    <circle cx="453" cy="64" r="8"/>
+  </g>
+</svg>

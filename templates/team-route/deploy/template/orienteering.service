@@ -1,0 +1,23 @@
+[Unit]
+Description=Orienteering event web application
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=orientation
+Group=orientation
+WorkingDirectory=/srv/orienteering
+EnvironmentFile=/etc/orienteering.env
+ExecStart=/srv/orienteering/.venv/bin/gunicorn --workers 2 --threads 4 --worker-class gthread --timeout 60 --bind 127.0.0.1:8016 app:app
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/orienteering/data
+
+[Install]
+WantedBy=multi-user.target

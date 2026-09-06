@@ -1,0 +1,209 @@
+{
+  "project": {
+    "id": "campus-echo-trail",
+    "name": "校园回声·个人剧情闯关",
+    "short_name": "校园回声",
+    "tagline": "沿着四段线索前进，拾起回声，解锁终章。",
+    "description": "在校园建筑与公共空间中完成观察题。主线分批开放，旁枝自由选择，完成终章后生成兑奖凭证。",
+    "location": "示例大学校园",
+    "status": "模板演示",
+    "cooldown_seconds": 15,
+    "show_test_entry": true
+  },
+  "identity": {
+    "primary_label": "报名编号",
+    "primary_placeholder": "请输入 6—20 位报名编号",
+    "primary_pattern": "[A-Z0-9-]{6,20}",
+    "primary_error": "请输入 6—20 位字母、数字或连字符报名编号。",
+    "secondary_label": "联系电话",
+    "secondary_placeholder": "请输入 6—20 位联系电话",
+    "secondary_pattern": "[0-9]{6,20}",
+    "secondary_error": "请输入 6—20 位数字联系电话。"
+  },
+  "main_waves": [
+    ["A1", "A2"],
+    ["A3", "A4"]
+  ],
+  "rewards": {
+    "base_label": "完成纪念章",
+    "base_stock": 100,
+    "eligibility_label": "实体礼物领取资格",
+    "lottery_prizes": [
+      {"tier": "gold", "label": "金色回声", "stock": 2},
+      {"tier": "silver", "label": "银色回声", "stock": 6},
+      {"tier": "green", "label": "青色回声", "stock": 12}
+    ]
+  },
+  "design": {
+    "assets": {
+      "favicon": "/static/assets/compass-mascot.svg",
+      "mascot": "/static/assets/compass-mascot.svg",
+      "watermark": "/static/assets/trail-wordmark.svg",
+      "footer": "/static/assets/trail-wordmark.svg"
+    },
+    "theme": {
+      "background": "#EEF4F1",
+      "background_alt": "#E3EEEA",
+      "card": "#FFFFFF",
+      "text": "#163029",
+      "text_soft": "#4F665F",
+      "text_faint": "#90A59E",
+      "primary": "#138A7D",
+      "primary_dark": "#0E6F64",
+      "primary_deep": "#0B524A",
+      "primary_soft": "#D8ECE8",
+      "accent": "#C79A52",
+      "accent_dark": "#A87F3C",
+      "accent_soft": "#ECD9AD",
+      "muted": "#93B3AC",
+      "danger": "#C25B43",
+      "line": "#DCE8E3"
+    }
+  },
+  "ui": {
+    "home_eyebrow": "活动入口",
+    "home_title": "选择一场个人定向",
+    "home_lede": "进度保存在服务器；刷新或重新打开后可继续。",
+    "entry_eyebrow": "校园回声 · 个人定向",
+    "entry_title_lines": ["循迹校园", "拾起回声"],
+    "login_title": "用报名信息开启这一程",
+    "login_note": "活动向已报名参与者开放 · 进度自动保存",
+    "footer": "示例大学 · 校园定向",
+    "credits": "网页模板 · Lynn WishingCat",
+    "cooldown_policy": "任一题答错后，全部题目暂停 {seconds} 秒。",
+    "phase_titles": {
+      "main": "沿着现场线索前进",
+      "post_main_choice": "主线回声已经集齐",
+      "bonus": "旁枝仍有回声",
+      "final": "终章已经开启",
+      "completed": "向光而行"
+    },
+    "phase_ledes": {
+      "main": "完成当前一组题目后，下一组线索会自动出现。",
+      "post_main_choice": "可以直接开启终章，也可以先探索旁枝；每完成一道旁枝题，多一次抽奖机会。",
+      "bonus": "旁枝题可任选完成，也可以随时收束旁枝，开启终章。",
+      "final": "回看已经收集的回声，完成最后一道组合谜题。",
+      "completed": "终章完成。请抽完机会并领取完成凭证。"
+    },
+    "final_eyebrow": "终 章 · 汇 聚",
+    "final_title": "向光而行",
+    "final_lede": "一路收集的主线回声，在此汇成终章。",
+    "score_label": "终章线索图",
+    "choice_title": "恭喜你集齐全部主线回声",
+    "bonus_complete_title": "所有旁枝的光都已收入掌心",
+    "completed_title": "向光而行",
+    "completed_body": "一路寻找，不觉已经走到终点。恭喜你顺利通关！\n愿你把今天的发现带向下一段旅程，也愿新的故事从此刻开始。",
+    "gift_lines": ["谢谢你完成这趟旅程", "愿今天的回声", "也能照亮下一次出发"],
+    "gift_side_label": "校园定向",
+    "gift_footer": "— 校园回声 —"
+  },
+  "questions": [
+    {
+      "id": "A1",
+      "title": "入口铭牌",
+      "kind": "main",
+      "required": true,
+      "location": "校园主入口",
+      "prompt": "找到入口旁的示例铭牌。铭牌左下角有几个圆点？（演示答案：4）",
+      "guidance": "只统计铭牌左下角的圆点。",
+      "answer_format": "1 位数字",
+      "aliases": ["4", "四", "4个", "四个"],
+      "hints": ["观察范围：只看入口旁的示例铭牌。", "操作翻译：统计左下角圆点，不计文字中的标点。"],
+      "echo": {"before": "你在入口拾起第一枚", "highlight": "光", "after": "，它让陌生的路线有了方向。", "stroke_count": 6}
+    },
+    {
+      "id": "A2",
+      "title": "树影长廊",
+      "kind": "main",
+      "required": true,
+      "location": "中央步道",
+      "prompt": "找到示例路牌，提交最上方箭头指向的方位。（演示答案：东）",
+      "guidance": "以路牌正面为准，读取最上方箭头。",
+      "answer_format": "1 个汉字",
+      "aliases": ["东", "東", "东方", "東方"],
+      "hints": ["观察范围：中央步道的绿色示例路牌。", "操作翻译：只提交最上方箭头的方位。"],
+      "echo": {"before": "沿着树影向", "highlight": "前", "after": "，脚步会替你记住校园的纹理。", "stroke_count": 9}
+    },
+    {
+      "id": "A3",
+      "title": "钟楼回声",
+      "kind": "main",
+      "required": true,
+      "location": "钟楼广场",
+      "prompt": "观察示例时钟，提交整点数字。（演示答案：10）",
+      "guidance": "读取时针所指的整点，不必填写“点”。",
+      "answer_format": "2 位数字",
+      "aliases": ["10", "十", "十点", "10点"],
+      "hints": ["观察范围：只看钟楼正面的时钟。", "操作翻译：提交时针指向的整点。"],
+      "echo": {"before": "钟声落下，第", "highlight": "十", "after": "次回响把时间折进了你的路线。", "stroke_count": 2}
+    },
+    {
+      "id": "A4",
+      "title": "终点坐标",
+      "kind": "main",
+      "required": true,
+      "location": "图书馆台阶",
+      "prompt": "数一数示例台阶上的铜色标记。（演示答案：3）",
+      "guidance": "从最下一级开始，只数铜色标记。",
+      "answer_format": "1 位数字",
+      "aliases": ["3", "三", "3个", "三个"],
+      "hints": ["观察范围：图书馆正门这一组台阶。", "操作翻译：只数铜色标记。"],
+      "echo": {"before": "你在台阶上停了", "highlight": "三", "after": "次，终于看见所有线索汇向同一处。", "stroke_count": 3}
+    },
+    {
+      "id": "B1",
+      "title": "屋檐彩蛋",
+      "kind": "bonus",
+      "required": false,
+      "location": "旧教学楼",
+      "prompt": "屋檐下的示例小牌是什么颜色？（演示答案：蓝）",
+      "guidance": "观察旧教学楼入口正上方。",
+      "answer_format": "1 个汉字",
+      "aliases": ["蓝", "藍", "蓝色", "藍色"],
+      "hints": ["观察范围：入口正上方。", "操作翻译：提交颜色名称。"],
+      "echo": {"before": "主线之外，你又拾起一枚屋檐下的蓝色微光。", "highlight": "", "after": "", "stroke_count": null}
+    },
+    {
+      "id": "B2",
+      "title": "花园暗号",
+      "kind": "bonus",
+      "required": false,
+      "location": "共享花园",
+      "prompt": "找到示例花盆底部的两个字。（演示答案：再见）",
+      "guidance": "轻轻抬起空花盆，不要移动有植物的花盆。",
+      "answer_format": "2 个汉字",
+      "aliases": ["再见", "再見"],
+      "hints": ["观察范围：只看标有星号的空花盆。", "操作翻译：提交花盆底部的两个字。"],
+      "echo": {"before": "花园把一句再见藏在不起眼的角落，也把相遇留在心里。", "highlight": "", "after": "", "stroke_count": null}
+    },
+    {
+      "id": "Final",
+      "title": "回声终章",
+      "kind": "final",
+      "required": true,
+      "location": "网页终章 + 线索图",
+      "prompt": "回看四段主线回声的加重字，把它们组成一句四字祝福。（演示答案：向光而行）",
+      "guidance": "依次读取 A1—A4 回声中的加重字，再结合终章线索图。",
+      "answer_format": "4 个汉字",
+      "aliases": ["向光而行", "向光而行！"],
+      "hints": ["观察范围：只看主线百宝箱。", "操作翻译：依次读取四个加重字，再结合图中箭头调整顺序。"]
+    }
+  ],
+  "rescue_hints": {
+    "A1": [{"title": "观察范围", "text": "只看入口旁的示例铭牌。"}, {"title": "操作翻译", "text": "统计左下角圆点。"}],
+    "A2": [{"title": "观察范围", "text": "寻找中央步道的绿色路牌。"}, {"title": "操作翻译", "text": "提交最上方箭头方位。"}],
+    "A3": [{"title": "观察范围", "text": "只看钟楼正面。"}, {"title": "操作翻译", "text": "读取时针整点。"}],
+    "A4": [{"title": "观察范围", "text": "只看图书馆正门台阶。"}, {"title": "操作翻译", "text": "统计铜色标记。"}],
+    "B1": [{"title": "观察范围", "text": "旧教学楼入口正上方。"}, {"title": "操作翻译", "text": "提交小牌颜色。"}],
+    "B2": [{"title": "观察范围", "text": "标有星号的空花盆。"}, {"title": "操作翻译", "text": "提交花盆底部文字。"}],
+    "Final": [{"title": "观察范围", "text": "只看四段主线回声。"}, {"title": "操作翻译", "text": "读取加重字并结合线索图。"}]
+  },
+  "bonus_meta": {
+    "B1": {"difficulty": "中"},
+    "B2": {"difficulty": "较高"}
+  },
+  "score_images": [
+    {"src": "/static/assets/final-scroll.svg", "alt": "终章线索图", "caption": "终章线索图 · 点击查看大图"}
+  ]
+}
+

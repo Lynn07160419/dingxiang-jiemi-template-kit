@@ -1,0 +1,11 @@
+[Unit]
+Description=Hourly backup during an orienteering event
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+RandomizedDelaySec=120
+Unit=orienteering-backup.service
+
+[Install]
+WantedBy=timers.target

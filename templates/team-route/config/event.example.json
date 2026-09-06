@@ -1,0 +1,242 @@
+{
+  "event": {
+    "id": "campus-trail-2027",
+    "title": "校园寻迹·向新而行",
+    "subtitle": "2027 校园定向越野",
+    "location": "示例大学校园",
+    "start_at": "2027-09-01T09:00:00+08:00",
+    "end_at": "2027-09-01T12:00:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "testing_mode": false,
+    "gate_default": "setup",
+    "wrong_answer_cooldown_seconds": 15,
+    "photo_review_target_seconds": 120,
+    "photo_retention_days": 7
+  },
+  "security": {
+    "qr_secret": "REPLACE_WITH_A_RANDOM_SECRET",
+    "admin_password": "REPLACE_WITH_A_STRONG_PASSWORD",
+    "session_ttl_hours": 24,
+    "max_login_attempts": 8
+  },
+  "testing": {
+    "access_code": "REPLACE_TEST_CHANNEL_CODE",
+    "team_codes": []
+  },
+  "staff_roles": [
+    {
+      "id": "review",
+      "kind": "reviewer",
+      "label": "合照审核",
+      "code": "REPLACE_REVIEW_CODE"
+    }
+  ],
+  "design": {
+    "brand": {
+      "short_title": "校园寻迹",
+      "mark": "迹",
+      "footer": "示例大学 丨 校园定向"
+    },
+    "hero": {
+      "eyebrow": "CAMPUS ORIENTEERING · 2027",
+      "title_lines": ["校园寻迹", "向新而行"],
+      "description": "沿着四枚校园印记出发，在观察、协作与相遇中完成今天的路线。",
+      "decorative_text": "寻迹\n向新"
+    },
+    "assets": {
+      "favicon": "/static/assets/template/compass-mark.svg",
+      "mascot": "/static/assets/template/compass-mark.svg",
+      "footer_mascot": "/static/assets/template/route-stamp.svg"
+    },
+    "theme": {
+      "background": "#EEF4F1",
+      "background_alt": "#E3EEEA",
+      "card": "#FFFFFF",
+      "text": "#163029",
+      "text_soft": "#4F665F",
+      "text_faint": "#90A59E",
+      "primary": "#138A7D",
+      "primary_dark": "#0E6F64",
+      "primary_deep": "#0B524A",
+      "primary_soft": "#D8ECE8",
+      "accent": "#C79A52",
+      "accent_dark": "#A87F3C",
+      "accent_soft": "#ECD9AD",
+      "danger": "#C25B43",
+      "line": "#DCE8E3"
+    }
+  },
+  "ui": {
+    "loading_text": "正在铺开校园地图…",
+    "rules_read_seconds": 30,
+    "welcome": {
+      "title": "亲爱的探路者：",
+      "paragraphs": [
+        "欢迎来到“校园寻迹·向新而行”。",
+        "出发前请确认队友已经到齐，并确认队长可以使用报名信息登录。比赛期间建议由队长统一提交，其他成员协助观察和提醒。"
+      ],
+      "signoff": ["把好奇心装进行囊，", "祝你们一路有发现。"],
+      "enter_label": "进入队长登录"
+    },
+    "rules": {
+      "emergency_label": "校园应急电话",
+      "emergency_phone": "REPLACE_EMERGENCY_PHONE"
+    },
+    "sections": {
+      "checkpoints": {
+        "eyebrow": "顺序不限",
+        "title": "校园任务点",
+        "lede": "答对观察题——上传全队合照——等待审核——前往下一个点位。审核通过后计入得分。"
+      },
+      "story": {
+        "eyebrow": "沿途拾章",
+        "title": "一封给新同学的信",
+        "lede": "必过点合照上传成功后，信件片段会收入这里。"
+      },
+      "activities": {
+        "eyebrow": "现场互动",
+        "title": "游戏与神秘来客",
+        "lede": "完成并确认纸质记录后在网页中打勾；勾选只整理待办，不直接计分。"
+      },
+      "finish": {
+        "eyebrow": "路线归来",
+        "title": "本队已经完赛"
+      }
+    },
+    "credits": "活动主办方"
+  },
+  "npc_identity": {
+    "clothing": "橙色工作人员马甲",
+    "player_phrase": "今天往哪里走？",
+    "npc_reply": "向新而行！"
+  },
+  "checkpoints": [
+    {
+      "id": "M1",
+      "kind": "mandatory",
+      "title": "必过点一",
+      "location_hint": "填写不会直接泄露答案的位置提示。",
+      "prompt": "填写只能在现场观察后回答的题目。",
+      "points": 2,
+      "answer": {
+        "mode": "aliases",
+        "values": ["REPLACE_M1_ANSWER", "REPLACE_M1_ALIAS"]
+      },
+      "story": "填写第一段剧情；建议 60—120 字，并在各段中藏入可供彩蛋题识别的线索。"
+    },
+    {
+      "id": "M2",
+      "kind": "mandatory",
+      "title": "必过点二",
+      "location_hint": "填写位置提示。",
+      "prompt": "填写观察题题面。",
+      "points": 2,
+      "answer": {
+        "mode": "aliases",
+        "values": ["REPLACE_M2_ANSWER"]
+      },
+      "story": "填写第二段剧情。需要题图时，把图片放入 static/assets/questions，并增加 images 数组。"
+    },
+    {
+      "id": "M3",
+      "kind": "mandatory",
+      "title": "必过点三",
+      "location_hint": "填写位置提示。",
+      "prompt": "填写需要同时答出多个要素的观察题。",
+      "points": 2,
+      "answer": {
+        "mode": "contains_all",
+        "values": ["REPLACE_PART_A", "REPLACE_PART_B|REPLACE_PART_B_ALIAS"]
+      },
+      "story": "填写第三段剧情。"
+    },
+    {
+      "id": "M4",
+      "kind": "mandatory",
+      "title": "必过点四",
+      "location_hint": "填写位置提示。",
+      "prompt": "填写观察题题面。",
+      "points": 2,
+      "answer": {
+        "mode": "aliases",
+        "values": ["REPLACE_M4_ANSWER"]
+      },
+      "story": "填写第四段剧情。"
+    },
+    {
+      "id": "H1",
+      "kind": "hidden",
+      "title": "隐藏点一",
+      "location_hint": "填写用于寻找隐藏点的线索。",
+      "prompt": "填写观察题题面。",
+      "points": 3,
+      "answer": {
+        "mode": "aliases",
+        "values": ["REPLACE_H1_ANSWER"]
+      }
+    },
+    {
+      "id": "H2",
+      "kind": "hidden",
+      "title": "隐藏点二",
+      "location_hint": "填写用于寻找隐藏点的线索。",
+      "prompt": "填写观察题题面。",
+      "points": 3,
+      "answer": {
+        "mode": "aliases",
+        "values": ["REPLACE_H2_ANSWER"]
+      }
+    }
+  ],
+  "activities": [
+    {
+      "id": "G1",
+      "kind": "game",
+      "title": "协作游戏一",
+      "location": "填写地点",
+      "success_label": "填写高分标准",
+      "points_success": 2,
+      "points_fallback": 1
+    },
+    {
+      "id": "G2",
+      "kind": "game",
+      "title": "协作游戏二",
+      "location": "填写地点",
+      "success_label": "填写高分标准",
+      "points_success": 2,
+      "points_fallback": 1
+    },
+    {
+      "id": "N1",
+      "kind": "npc",
+      "title": "NPC 任务一",
+      "location": "填写活动范围",
+      "success_label": "填写高分标准",
+      "points_success": 2,
+      "points_fallback": 1
+    },
+    {
+      "id": "N2",
+      "kind": "npc",
+      "title": "NPC 任务二",
+      "location": "填写活动范围",
+      "success_label": "填写高分标准",
+      "points_success": 2,
+      "points_fallback": 1
+    }
+  ],
+  "story": {
+    "correct_order": ["M1", "M2", "M3", "M4"],
+    "order_points": 2,
+    "easter_answer": ["REPLACE_EASTER_ANSWER", "REPLACE_EASTER_ALIAS"],
+    "easter_points": 1
+  },
+  "review_reasons": [
+    "点位无法辨认",
+    "成员不完整",
+    "画面模糊或过暗",
+    "疑似重复或旧照片",
+    "其他"
+  ]
+}

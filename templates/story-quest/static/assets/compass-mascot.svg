@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-labelledby="title desc">
+  <title id="title">校园寻迹罗盘</title>
+  <desc id="desc">松石青和暖铜色的抽象罗盘角色，可替换为活动吉祥物。</desc>
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1aa697"/><stop offset="1" stop-color="#0b524a"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0b524a" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <circle cx="240" cy="240" r="172" fill="#fffdf7" stroke="#c79a52" stroke-width="12" filter="url(#shadow)"/>
+  <circle cx="240" cy="240" r="136" fill="url(#body)"/>
+  <path d="M240 110l34 96 96 34-96 34-34 96-34-96-96-34 96-34z" fill="#ecd9ad" stroke="#fffdf7" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M240 154l22 64-22 22-22-22z" fill="#c79a52"/>
+  <circle cx="240" cy="240" r="18" fill="#fffdf7"/>
+  <text x="240" y="430" text-anchor="middle" fill="#0b524a" font-size="28" font-family="sans-serif" letter-spacing="8">寻迹</text>
+</svg>
+

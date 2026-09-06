@@ -1,0 +1,39 @@
+{
+  "name": "定向越野网页模板包",
+  "version": "1.0.0",
+  "language": "zh-CN",
+  "modes": [
+    {
+      "id": "team-route",
+      "label": "团队竞赛版",
+      "path": "templates/team-route",
+      "entry": "app.py",
+      "config": "config/event.local.json",
+      "best_for": ["迎新定向", "城市探索", "园区团建"],
+      "features": ["队伍登录", "二维码计时", "观察题", "合照审核", "剧情拼图", "线下盖章补录", "排名"]
+    },
+    {
+      "id": "story-quest",
+      "label": "个人剧情闯关版",
+      "path": "templates/story-quest",
+      "entry": "app.py",
+      "config": "config/event.local.json",
+      "best_for": ["毕业季", "馆舍探索", "展览解谜"],
+      "features": ["个人进度", "主线波次", "旁枝选择", "回声收集", "终章画廊", "抽奖", "兑奖核销"]
+    }
+  ],
+  "themes": [
+    {
+      "id": "turquoise",
+      "label": "蓝绿松石 × 暖铜",
+      "path": "themes/turquoise"
+    }
+  ],
+  "private_patterns": [
+    "**/.env.local",
+    "**/config/event.local.json",
+    "**/data/**",
+    "**/outputs/**"
+  ]
+}
+

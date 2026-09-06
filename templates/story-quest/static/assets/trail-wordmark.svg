@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-labelledby="title desc">
+  <title id="title">校园回声装饰字</title>
+  <desc id="desc">可替换的模板水印字与路线符号。</desc>
+  <rect width="900" height="280" rx="36" fill="#eef4f1"/>
+  <path d="M72 184c74-132 166 62 246-54s170 92 250-20 170 44 256-36" fill="none" stroke="#138a7d" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 30"/>
+  <g fill="#c79a52" stroke="#fff" stroke-width="7">
+    <circle cx="76" cy="176" r="20"/><circle cx="324" cy="126" r="20"/><circle cx="572" cy="106" r="20"/><circle cx="822" cy="76" r="20"/>
+  </g>
+  <text x="450" y="244" text-anchor="middle" fill="#0b524a" font-size="46" font-family="serif" letter-spacing="24">校园回声</text>
+</svg>
+

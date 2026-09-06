@@ -1,0 +1,13 @@
+.DS_Store
+**/.venv/
+**/__pycache__/
+**/*.pyc
+**/.env
+**/.env.local
+**/config/event.local.json
+**/config/event.production*.json
+**/data/
+**/outputs/
+**/*.log
+**/*.pid
+

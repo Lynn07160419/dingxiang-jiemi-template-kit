@@ -1,0 +1,25 @@
+:root {
+  --trail-bg: #eef4f1;
+  --trail-bg-alt: #e3eeea;
+  --trail-card: #ffffff;
+  --trail-ink: #163029;
+  --trail-ink-soft: #4f665f;
+  --trail-ink-faint: #90a59e;
+  --trail-primary: #138a7d;
+  --trail-primary-dark: #0e6f64;
+  --trail-primary-deep: #0b524a;
+  --trail-primary-soft: #d8ece8;
+  --trail-accent: #c79a52;
+  --trail-accent-dark: #a87f3c;
+  --trail-accent-soft: #ecd9ad;
+  --trail-danger: #c25b43;
+  --trail-line: #dce8e3;
+  --trail-radius-sm: 12px;
+  --trail-radius-md: 18px;
+  --trail-radius-lg: 28px;
+  --trail-touch: 48px;
+  --trail-shadow: 0 16px 34px -28px rgba(11, 82, 74, 0.4);
+  --trail-serif: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+  --trail-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+

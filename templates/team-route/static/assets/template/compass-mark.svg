@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">定向越野罗盘标记</title>
+  <desc id="desc">青绿色圆角方章内有路线、定位点与罗盘指针</desc>
+  <defs>
+    <linearGradient id="field" x1="36" y1="28" x2="286" y2="296" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18A395"/>
+      <stop offset="1" stop-color="#0B524A"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0B524A" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect x="28" y="28" width="264" height="264" rx="78" fill="url(#field)" filter="url(#shadow)"/>
+  <path d="M82 220c31-68 56 17 93-50 25-46 45-45 67-69" fill="none" stroke="#ECD9AD" stroke-width="13" stroke-linecap="round" stroke-dasharray="2 25"/>
+  <circle cx="82" cy="220" r="17" fill="#fff" stroke="#C79A52" stroke-width="8"/>
+  <path d="M242 73c-31 0-56 25-56 56 0 42 56 91 56 91s56-49 56-91c0-31-25-56-56-56Z" fill="#fff" transform="translate(-28 -10) scale(.85)"/>
+  <circle cx="178" cy="100" r="14" fill="#138A7D"/>
+  <path d="m153 177 22-58 17 17 34-12-24 55-18-14-31 12Z" fill="#fff" opacity=".94"/>
+</svg>
